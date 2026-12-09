@@ -4,10 +4,7 @@ __pycache__/
 *$py.class
 
 # 练习骨架（02_practice 是练手，不是成品，不进仓库）
-# ★ 注意写法：必须写成 "目录/*" 才能用 ! 放行其中单个文件；
-#   写成 "目录/" 会让 git 根本不进那个目录，后面的 ! 全部失效。
 PG1/02_practice/*
-!PG1/02_practice/pg1_s0_env.py
 
 # 编辑器
 .vscode/
