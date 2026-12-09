@@ -19,3 +19,6 @@ desktop.ini
 
 # 临时
 *.tmp
+
+# R 历史（误产生的）
+.Rhistory
