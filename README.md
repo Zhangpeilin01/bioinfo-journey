@@ -34,4 +34,5 @@ python fasta_stats.py real_style.fasta
 
 ## 其他作品
 
-- [生信手册](https://zhangpeilin001.github.io/bioinfo-handbook/)：自建的学习手册网站
+- [生信手册](https://zhangpeilin001.github.io/bioinfo-handbook/)：自建学习手册网站（早期作品，单文件架构导致模块联动失效，核心功能重构中）
+- [个人主页](https://github.com/Zhangpeilin01)：方向、作品与路线一览
